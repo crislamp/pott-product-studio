@@ -264,3 +264,10 @@ h1, h2, h3, .nav-name, .nav-cta, .btn, .term, .hero-tag, .price-num, .svc-price,
 .btn, .contact-link { min-height: 48px; }
 .section, .contact-section { scroll-margin-top: 70px; }
 @media (max-width: 760px) { .section, .contact-section { scroll-margin-top: 100px; } }
+
+/* Demo do Studio Bela */
+.demo-box { margin-top: 1.5rem; padding: 1.4rem; border: 1px solid var(--border); background: linear-gradient(120deg, rgba(138,43,232,0.14), rgba(47,107,240,0.10)); }
+.demo-head { font-family: var(--display); font-weight: 700; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem; }
+.demo-box .price-text { margin-bottom: 1rem; }
+.demo-btn { background: transparent; color: var(--text); border-color: var(--accent); }
+.demo-btn:hover { background: var(--accent); color: var(--bg); }
