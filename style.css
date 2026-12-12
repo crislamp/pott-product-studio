@@ -319,3 +319,8 @@ h1, h2, h3, .nav-name, .nav-cta, .btn, .term, .hero-tag, .price-num, .svc-price,
   .cform-foot { flex-direction: column; align-items: stretch; }
   .cform-foot .btn { justify-content: center; }
 }
+
+/* Demo reassurance */
+.demo-note { margin-top: 0.6rem; font-size: 0.9rem; color: var(--text-dim); }
+.mid-cta { margin-top: 1.8rem; text-align: center; }
+.mid-cta .demo-note { margin-top: 0.7rem; }
