@@ -393,6 +393,7 @@
     var f = form.elements;
     var text = L[0] + '\n\n' + L[1] + ': ' + f.nome.value.trim() + '\n' + L[3] + ': ' + f.ramo.value + '\n' + L[4] + ': ' + f.ajuda.value.trim();
     var url = 'https://wa.me/5553997110168?text=' + encodeURIComponent(text);
+    if (typeof gtag === 'function') { gtag('event', 'enviar_formulario', { form_language: 'en', form_industry: f.ramo.value }); }
     var w = window.open(url, '_blank');
     if (w) { w.opener = null; } else { window.location.href = url; }
     dlg.close(); form.reset();
