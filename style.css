@@ -324,3 +324,11 @@ h1, h2, h3, .nav-name, .nav-cta, .btn, .term, .hero-tag, .price-num, .svc-price,
 .demo-note { margin-top: 0.6rem; font-size: 0.9rem; color: var(--text-dim); }
 .mid-cta { margin-top: 1.8rem; text-align: center; }
 .mid-cta .demo-note { margin-top: 0.7rem; }
+
+/* Linha do serviço dentro do h1 da home */
+.hero-title .h1-sub { display: block; margin-top: 0.9rem; font-family: var(--sans); font-size: clamp(1rem, 2.6vw, 1.25rem); font-weight: 500; line-height: 1.45; text-transform: none; letter-spacing: 0; color: var(--text); }
+
+/* Quando nem vale a pena */
+.not-worth { max-width: 720px; }
+.not-worth li::before { content: '✕ '; color: var(--magenta); }
+.not-worth strong { color: var(--text); font-weight: 600; }
